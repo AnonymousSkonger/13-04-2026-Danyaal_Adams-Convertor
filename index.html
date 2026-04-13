@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="SEO" content="currency converter, currency exchange, currency rates, currency calculator, currency conversion, currency converter online, currency converter app, currency converter tool, currency converter website, currency converter software">
+    <meta name="Author" content="Daniyaal Adams">
+    <title>Convertor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form id="convertorForm">
+        <p id="currency_label">Currency:</p>
+        <select id="currencyDropdown" name="currency">
+            <option value="">Select currency</option>
+            <option value="USD">USD</option>
+            <option value="EUR">EUR</option>
+            <option value="GBP">GBP</option>
+            <option value="ZAR">ZAR</option>
+        </select>
+        <br>
+        <p id="convertor_label">Converter currency:</p>
+        <select id="convertorDropdown" name="convertor">
+            <option value="">Select currency</option>
+            <option value="USD">USD</option>
+            <option value="EUR">EUR</option>
+            <option value="GBP">GBP</option>
+            <option value="ZAR">ZAR</option>
+        </select>
+        <br>
+        <input type="number" name="amount" id="amount" placeholder="Enter currency amount" step="0.01" min="0">
+        <br>
+        <button type="submit" value="Convert">Convert</button>
+    </form>
+    <p id="result"></p>
+    <script src="script.js"></script>
+</body>
+</html>
